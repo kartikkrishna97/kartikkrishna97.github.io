@@ -3,103 +3,108 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10151c">
-  <meta name="description" content="Kartik — machine learning, neuro-symbolic reasoning, and applied AI.">
-  <title>Kartik | Machine Learning & AI</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#fafbfc">
+  <meta name="description" content="Krishna Kartik — machine learning researcher and data scientist. Research in neuro-symbolic reasoning, combinatorial optimization, and language-model evaluation.">
+  <title>Krishna Kartik | Machine Learning & Research</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="page-noise"></div>
-  <header class="nav-wrap">
-    <nav class="nav container">
-      <a class="brand" href="#top"><span class="brand-mark">K.</span><span>Kartik</span></a>
-      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <div class="nav-links">
-        <a href="#about">About</a><a href="#research">Research</a><a href="#work">Experience</a><a href="#projects">Projects</a><a href="#contact" class="nav-cta">Get in touch <span>↗</span></a>
-      </div>
-    </nav>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#about">Krishna Kartik<span> / personal website</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a class="cv-nav" href="assets/Kartik_CV.pdf">CV <span class="file-type">PDF</span></a>
+      </nav>
+    </div>
   </header>
 
-  <main id="top">
-    <section class="hero container">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="pulse"></span> MACHINE LEARNING · RESEARCH · ENGINEERING</div>
-        <h1>Building intelligent systems.<br><em>Understanding why</em> they work.</h1>
-        <p class="hero-lede">I’m Kartik, a machine learning practitioner interested in the foundations of learning and reasoning—and in turning those ideas into useful AI systems.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#research">Explore my work <span>↓</span></a>
-          <a class="button button-quiet" href="https://github.com/kartikkrishna97" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+  <div class="page-layout">
+    <aside class="profile" aria-label="Profile and contact">
+      <div class="monogram" aria-hidden="true">kk<span>.</span></div>
+      <p class="profile-name">Krishna Kartik</p>
+      <p class="profile-role">Data Scientist<br>Fractal Analytics</p>
+      <p class="location">Bangalore, India</p>
+      <div class="profile-links">
+        <a href="mailto:kartikkrishna108@gmail.com">Email</a>
+        <a href="https://github.com/kartikkrishna97">GitHub</a>
+        <a href="https://www.linkedin.com/in/kartik-krishna-b07426133">LinkedIn</a>
+        <a href="assets/Kartik_CV.pdf" download>Download CV <span class="file-type">PDF</span></a>
+      </div>
+      <div class="sidebar-note">
+        <p class="small-heading">Research interests</p>
+        <ul><li>Neuro-symbolic AI</li><li>Combinatorial reasoning</li><li>Reinforcement learning</li><li>LLM evaluation</li></ul>
+      </div>
+    </aside>
+
+    <main id="main">
+      <section class="introduction" id="about" aria-labelledby="name">
+        <p class="eyebrow">Machine learning · Reasoning · Applied AI</p>
+        <h1 id="name">Kuchimanchi<br> Krishna Kartik</h1>
+        <p class="intro-lead">I work on machine learning systems that learn, reason, and solve structured problems.</p>
+        <p>I am a Data Scientist at <strong>Fractal Analytics</strong>, where I develop LLM evaluation and agentic AI systems for requirements analysis and product security documentation.</p>
+        <p>Previously, I was an AI Research Engineer at Metadome.ai and a Junior Research Fellow at <strong>IIT Delhi</strong>, supervised by Prof. Parag Singla and Prof. Mausam. My research there explored neuro-symbolic methods for combinatorial optimization and the reasoning capabilities of large language models.</p>
+        <p>I hold an M.Tech in Signal Processing and Machine Learning from the <strong>National Institute of Technology Karnataka</strong>.</p>
+        <a class="inline-contact" href="mailto:kartikkrishna108@gmail.com">kartikkrishna108@gmail.com</a>
+      </section>
+
+      <section id="research" aria-labelledby="research-title">
+        <div class="section-heading"><h2 id="research-title">Research</h2><span>Selected work</span></div>
+        <article class="paper">
+          <p class="eyebrow">Manuscript · Submitted to ICLR 2025</p>
+          <h3>FCoReBench: Can LLMs Solve Challenging First-Order Combinatorial Reasoning Problems?</h3>
+          <p class="authors"><strong>Krishna Kartik</strong>, Chinmay Mittal, Mausam, Parag Singla</p>
+          <p>A benchmark of 40 computationally hard problems across graph theory and optimization. We proposed SymPro-LM, a neuro-symbolic framework that combines program interpreters with symbolic solvers to tackle structured reasoning tasks.</p>
+          <p class="paper-note">Research conducted at IIT Delhi with Prof. Parag Singla and Prof. Mausam.</p>
+        </article>
+        <article class="research-note">
+          <h3>Generalization in neural combinatorial optimization</h3>
+          <p>Investigated deep learning approaches to Sudoku and N-Queens, including a size-invariant neural integer linear programming architecture. The work explored few-shot generalization to larger Sudoku grids and comparisons with graph neural network baselines.</p>
+        </article>
+      </section>
+
+      <section id="experience" aria-labelledby="experience-title">
+        <div class="section-heading"><h2 id="experience-title">Experience</h2></div>
+        <article class="dated-entry">
+          <div class="entry-date">Apr 2026 – Present</div>
+          <div><h3>Fractal Analytics</h3><p class="entry-role">Data Scientist · Bangalore</p><p>Developing LLM-as-a-Judge evaluation for product requirements and agentic workflows for security documentation. Built a unified security data model in Databricks and automated documentation workflows that reduced turnaround from a week to a few hours.</p></div>
+        </article>
+        <article class="dated-entry">
+          <div class="entry-date">Apr 2025 – Feb 2026</div>
+          <div><h3>Metadome.ai</h3><p class="entry-role">AI Research Engineer 1 · Bangalore</p><p>Built and deployed conversational AI for automotive applications, including a multilingual Graph-RAG agent using Neo4j and Qdrant. Developed evaluation and monitoring pipelines, dynamic prompt composition, and streaming improvements that reduced response latency from 12 to 3 seconds.</p></div>
+        </article>
+        <article class="dated-entry">
+          <div class="entry-date">Jan 2023 – Jun 2024</div>
+          <div><h3>Indian Institute of Technology Delhi</h3><p class="entry-role">Junior Research Fellow · New Delhi</p><p>Worked with Prof. Parag Singla and Prof. Mausam on neural combinatorial optimization, size generalization, and LLM reasoning. Developed FCoReBench and contributed to the SymPro-LM framework.</p></div>
+        </article>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-title">
+        <div class="section-heading"><h2 id="projects-title">Selected projects</h2><a href="https://github.com/kartikkrishna97">All repositories</a></div>
+        <div class="project-list">
+          <article><div class="project-heading"><h3><a href="https://github.com/kartikkrishna97/Mujoco-Agents">Learning agent behaviour</a></h3><span>Reinforcement learning</span></div><p>Imitation learning with DAgger and policy learning with Policy Gradient, Actor-Critic, and Soft Actor-Critic for Hopper and Ant in MuJoCo.</p></article>
+          <article><div class="project-heading"><h3>Video question answering</h3><span>Visual reasoning</span></div><p>Explored counterfactual, predictive, and explanatory reasoning on CLEVRER using a 3D CNN–BERT baseline and SlotFormer.</p></article>
+          <article><div class="project-heading"><h3><a href="https://github.com/kartikkrishna97/Transforming-Hand-Written-Equations-to-Latex">Handwritten equations to LaTeX</a></h3><span>Vision & language</span></div><p>Trained a CNN–LSTM model to decode equations from images and benchmarked BLIP for image-to-text generation.</p></article>
+          <article><div class="project-heading"><h3><a href="https://github.com/kartikkrishna97/Deep-Q-Learning">Deep Q-learning</a></h3><span>Reinforcement learning</span></div><p>Implemented tabular and deep Q-learning in a custom car environment, with experience replay and Double Q-learning.</p></article>
         </div>
-        <div class="hero-meta"><span>HYDERABAD, INDIA</span><span class="meta-line"></span><span>OPEN TO RESEARCH CONVERSATIONS</span></div>
-      </div>
-      <div class="hero-art" aria-label="Abstract illustration of connected learning systems">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="core"><span>ML</span><small>LEARN<br>· REASON<br>· ACT</small></div>
-        <div class="node node-a">01 <b>LEARNING</b></div>
-        <div class="node node-b">02 <b>REASONING</b></div>
-        <div class="node node-c">03 <b>AGENTS</b></div>
-        <div class="art-cross cross-a">+</div><div class="art-cross cross-b">+</div>
-      </div>
-    </section>
+      </section>
 
-    <section class="ticker" aria-label="Areas of interest"><div class="ticker-track">
-      <span>THEORETICAL ML</span><i>✳</i><span>NEURO-SYMBOLIC AI</span><i>✳</i><span>REINFORCEMENT LEARNING</span><i>✳</i><span>LLM REASONING</span><i>✳</i><span>RETRIEVAL-AUGMENTED GENERATION</span><i>✳</i><span>THEORETICAL ML</span><i>✳</i><span>NEURO-SYMBOLIC AI</span><i>✳</i><span>REINFORCEMENT LEARNING</span><i>✳</i>
-    </div></section>
+      <section id="education" aria-labelledby="education-title">
+        <div class="section-heading"><h2 id="education-title">Education</h2></div>
+        <article class="dated-entry education-entry"><div class="entry-date">May 2022</div><div><h3>National Institute of Technology Karnataka</h3><p>M.Tech · Signal Processing and Machine Learning</p><p class="secondary">CGPA: 8.16 / 10</p></div></article>
+        <article class="dated-entry education-entry"><div class="entry-date">May 2019</div><div><h3>Jawaharlal Technological University, Hyderabad</h3><p>B.Tech · Electronics and Communication Engineering</p></div></article>
+      </section>
 
-    <section class="section container" id="about">
-      <div class="section-heading"><span class="section-index">01 / ABOUT</span><h2>Curiosity across<br><em>theory and practice.</em></h2></div>
-      <div class="about-grid">
-        <p class="about-lead">My interests sit at the intersection of machine learning, reasoning, and decision-making.</p>
-        <div class="about-body">
-          <p>I have worked on evaluating the reasoning capabilities of language models on challenging combinatorial problems, building neuro-symbolic approaches, and developing production AI systems. I enjoy moving between the mathematical ideas behind learning algorithms and the engineering required to make them work in real settings.</p>
-          <p>My current learning interests include statistical learning theory, online learning, reinforcement learning, regret and sample-complexity analysis, and the foundations of intelligent agents.</p>
-          <div class="education"><span class="mini-label">EDUCATION</span><div><strong>M.Tech, Signal Processing and Machine Learning</strong><small>National Institute of Technology Karnataka · 2020—2022</small></div></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-dark" id="research">
-      <div class="container">
-        <div class="section-heading"><span class="section-index">02 / RESEARCH</span><h2>Questions that<br><em>keep me thinking.</em></h2></div>
-        <div class="research-grid">
-          <article class="research-card"><span class="card-number">R.01</span><div class="research-icon">⌘</div><h3>Learning theory</h3><p>Generalization, sample complexity, PAC learning, and the theoretical principles that shape what learning systems can achieve.</p><div class="tag-row"><span>Generalization</span><span>VC dimension</span><span>ERM</span></div></article>
-          <article class="research-card"><span class="card-number">R.02</span><div class="research-icon">◇</div><h3>Neuro-symbolic reasoning</h3><p>Combining neural representations with structured constraints, and rigorously evaluating whether models can solve problems that require multi-step reasoning.</p><div class="tag-row"><span>LLM reasoning</span><span>Combinatorial problems</span></div></article>
-          <article class="research-card"><span class="card-number">R.03</span><div class="research-icon">↗</div><h3>Reinforcement learning</h3><p>Decision-making under uncertainty, online learning, bandits, regret, and the complexity of learning to act.</p><div class="tag-row"><span>Online learning</span><span>Bandits</span><span>MDPs</span></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section container" id="work">
-      <div class="section-heading"><span class="section-index">03 / EXPERIENCE</span><h2>From research ideas<br><em>to deployed systems.</em></h2></div>
-      <div class="timeline">
-        <article class="timeline-item"><div class="timeline-date">CURRENT</div><div class="timeline-content"><div class="timeline-top"><h3>Data Scientist</h3><span class="timeline-type">INDUSTRY</span></div><h4>Fractal · Hyderabad</h4><p>Working in data science and applied machine learning. <span class="muted">Add a concise description of your current projects and impact here.</span></p></div></article>
-        <article class="timeline-item"><div class="timeline-date">PREVIOUS</div><div class="timeline-content"><div class="timeline-top"><h3>AI / ML Engineering</h3><span class="timeline-type">INDUSTRY</span></div><h4>Metadome</h4><p>Worked on production LLM applications, including lead-qualification insights using 33+ customer signals, and a multilingual Graph-RAG chatbot with tool calling using Neo4j and Qdrant. Deployed solutions with automotive OEMs including Lucid, Mercedes-Benz, Toyota, and GAC Motors.</p></div></article>
-        <article class="timeline-item"><div class="timeline-date">THROUGH 2024</div><div class="timeline-content"><div class="timeline-top"><h3>Research — Neuro-symbolic Machine Learning</h3><span class="timeline-type">RESEARCH</span></div><h4>Indian Institute of Technology Delhi</h4><p>Collaborated with Prof. Parag Singla and Prof. Mausam on evaluating LLM reasoning over challenging NP-hard problems. Work included a dynamic benchmark with 40 problem types and synthetic test cases, and the SymPro-LM approach. The work was submitted to ICLR 2025.</p></div></article>
-      </div>
-    </section>
-
-    <section class="section projects-section" id="projects">
-      <div class="container">
-        <div class="section-heading"><span class="section-index">04 / SELECTED WORK</span><h2>Some things I’ve<br><em>built and explored.</em></h2></div>
-        <div class="project-grid">
-          <article class="project-card project-featured"><div class="project-topline"><span>01 — RESEARCH</span><span>NEURO-SYMBOLIC AI</span></div><div class="project-visual visual-sudoku"><div class="sudoku-grid"><span>4</span><span>·</span><span>7</span><span>·</span><span>2</span><span>·</span><span>·</span><span>8</span><span>·</span><span>·</span><span>5</span><span>·</span><span>9</span><span>·</span><span>·</span><span>·</span></div><div class="visual-caption">STRUCTURE × LEARNING</div></div><h3>SymPro-LM & LLM reasoning benchmark</h3><p>Exploring language-model reasoning on NP-hard problems through structured problem generation, evaluation, and neuro-symbolic methods.</p><a class="text-link" href="https://github.com/kartikkrishna97" target="_blank" rel="noreferrer">Explore related code <span>↗</span></a></article>
-          <article class="project-card"><div class="project-topline"><span>02 — ENGINEERING</span><span>REINFORCEMENT LEARNING</span></div><div class="project-visual visual-agents"><div class="agent-path"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div><div class="agent-label">ENVIRONMENT → POLICY → ACTION</div></div><h3>MuJoCo Agents</h3><p>Reinforcement-learning experiments and agent environments.</p><a class="text-link" href="https://github.com/kartikkrishna97/Mujoco-Agents" target="_blank" rel="noreferrer">View repository <span>↗</span></a></article>
-          <article class="project-card"><div class="project-topline"><span>03 — APPLIED AI</span><span>RAG · GRAPH SYSTEMS</span></div><div class="project-visual visual-graph"><div class="graph-lines"></div><b class="graph-node gn1">KG</b><b class="graph-node gn2">R</b><b class="graph-node gn3">LLM</b><b class="graph-node gn4">TOOL</b><b class="graph-node gn5">DB</b></div><h3>Multilingual Graph-RAG assistant</h3><p>A tool-calling conversational system integrating graph and vector retrieval with Neo4j and Qdrant.</p><span class="project-note">PRODUCTION SYSTEM · METADOME</span></article>
-        </div>
-        <div class="more-projects"><span>MORE EXPERIMENTS & CODE</span><a class="text-link" href="https://github.com/kartikkrishna97" target="_blank" rel="noreferrer">Browse GitHub <span>↗</span></a></div>
-      </div>
-    </section>
-
-    <section class="section container service-section">
-      <div class="service-box"><div><span class="section-index">05 / SERVICE</span><h2>Contributing to<br><em>the research community.</em></h2></div><div class="service-copy"><div class="service-stat">ICLR <span>2025</span></div><h3>Reviewer</h3><p>Served as a reviewer for the International Conference on Learning Representations (ICLR).</p><span class="muted small">Update this entry if you want to list additional reviewing years or venues.</span></div></div>
-    </section>
-
-    <section class="contact-section" id="contact"><div class="container contact-inner"><span class="section-index">06 / CONTACT</span><h2>Have an interesting<br><em>problem in mind?</em></h2><p>I’m always glad to connect about machine learning, theory, research collaborations, and building intelligent systems.</p><div class="contact-actions"><a class="button button-primary" href="mailto:YOUR_EMAIL@example.com">Email me <span>↗</span></a><a class="button button-outline" href="https://github.com/kartikkrishna97" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><a class="button button-outline" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a></div></div></section>
-  </main>
-  <footer class="footer container"><a class="brand" href="#top"><span class="brand-mark">K.</span><span>Kartik</span></a><span>© <span id="year"></span> · Built with curiosity.</span><a href="#top">BACK TO TOP ↑</a></footer>
-  <script src="script.js"></script>
+      <section id="service" aria-labelledby="service-title">
+        <div class="section-heading"><h2 id="service-title">Academic service</h2></div>
+        <p>Reviewer for <strong>ICLR 2025 and 2026</strong> and the <strong>NeurIPS Maths AI Workshop</strong>.</p>
+      </section>
+      <footer><span>Krishna Kartik</span><a href="mailto:kartikkrishna108@gmail.com">Get in touch</a><a href="#about">Back to top</a></footer>
+    </main>
+  </div>
 </body>
 </html>
