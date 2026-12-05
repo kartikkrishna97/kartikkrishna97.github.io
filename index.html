@@ -3,113 +3,132 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fafbfc">
+  <meta name="color-scheme" content="light dark">
   <meta name="description" content="Krishna Kartik — machine learning researcher and data scientist. Research in neuro-symbolic reasoning, combinatorial optimization, and language-model evaluation.">
-  <title>Krishna Kartik | Machine Learning & Research</title>
+  <title>Kuchimanchi Krishna Kartik | Machine Learning &amp; Research</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script src="script.js"></script>
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body id="about">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="wordmark" href="#about">Krishna Kartik<span> / personal website</span></a>
-      <nav aria-label="Main navigation">
-        <a href="#research">Research</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a class="cv-nav" href="assets/Kartik_CV.pdf">CV <span class="file-type">PDF</span></a>
+
+  <header class="profile">
+    <img class="profile-photo" src="assets/profile.jpg" alt="Krishna Kartik sitting by the sea" width="768" height="1024">
+    <div>
+      <h1>Krishna Kartik</h1>
+      <p class="profile-location">Bangalore, India</p>
+      <nav class="profile-links" aria-label="Profile links">
+        <ul>
+          <li><a href="assets/Kartik_CV.pdf">CV</a></li>
+          <li><a href="https://github.com/kartikkrishna97">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/kartik-krishna-b07426133">LinkedIn</a></li>
+          <li><a href="mailto:kartikkrishna108@gmail.com">Email</a></li>
+        </ul>
+        <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+          <span aria-hidden="true">☽</span>
+        </button>
       </nav>
     </div>
   </header>
 
-  <div class="page-layout">
-    <aside class="profile" aria-label="Profile and contact">
-      <img class="profile-photo" src="assets/profile.jpg" alt="Krishna Kartik sitting by the sea" width="180" height="200">
-      <p class="profile-name">Krishna Kartik</p>
-      <p class="profile-role">Data Scientist<br>Fractal Analytics</p>
-      <p class="location">Bangalore, India</p>
-      <div class="profile-links">
-        <a href="mailto:kartikkrishna108@gmail.com">Email</a>
-        <a href="https://github.com/kartikkrishna97">GitHub</a>
-        <a href="https://www.linkedin.com/in/kartik-krishna-b07426133">LinkedIn</a>
-        <a href="assets/Kartik_CV.pdf" download>Download CV <span class="file-type">PDF</span></a>
-      </div>
-      <div class="sidebar-note">
-        <p class="small-heading">Research interests</p>
-        <ul><li>Neuro-symbolic AI</li><li>Combinatorial reasoning</li><li>Reinforcement learning</li><li>LLM evaluation</li></ul>
-      </div>
-    </aside>
+  <main id="main" tabindex="-1">
+    <div class="introduction">
+      <p>I am a data scientist at <strong>Fractal Analytics</strong>, where I develop LLM evaluation and agentic AI systems for requirements analysis and product security documentation.</p>
+      <p>My research interests include neuro-symbolic AI, combinatorial reasoning, reinforcement learning, and LLM evaluation.</p>
+      <p>Previously, I was an AI Research Engineer at Metadome.ai and a Junior Research Fellow at <strong>IIT Delhi</strong>, supervised by Prof. Parag Singla and Prof. Mausam. My research there explored neuro-symbolic methods for combinatorial optimization and the reasoning capabilities of large language models.</p>
+      <p>I hold an M.Tech in Signal Processing and Machine Learning from the <strong>National Institute of Technology Karnataka</strong>.</p>
+    </div>
 
-    <main id="main">
-      <section class="introduction" id="about" aria-labelledby="name">
-        <p class="eyebrow">Machine learning · Reasoning · Applied AI</p>
-        <h1 id="name">Kuchimanchi<br> Krishna Kartik</h1>
-        <p class="intro-lead">I work on machine learning systems that learn, reason, and solve structured problems.</p>
-        <p>I am a Data Scientist at <strong>Fractal Analytics</strong>, where I develop LLM evaluation and agentic AI systems for requirements analysis and product security documentation.</p>
-        <p>Previously, I was an AI Research Engineer at Metadome.ai and a Junior Research Fellow at <strong>IIT Delhi</strong>, supervised by Prof. Parag Singla and Prof. Mausam. My research there explored neuro-symbolic methods for combinatorial optimization and the reasoning capabilities of large language models.</p>
-        <p>I hold an M.Tech in Signal Processing and Machine Learning from the <strong>National Institute of Technology Karnataka</strong>.</p>
-        <a class="inline-contact" href="mailto:kartikkrishna108@gmail.com">kartikkrishna108@gmail.com</a>
-      </section>
+    <section id="news" aria-labelledby="news-title">
+      <h2 id="news-title">News</h2>
+      <ul class="news-list" role="list">
+        <li><time datetime="2026-04">Apr 2026</time><span>Joined Fractal Analytics as a Data Scientist.</span></li>
+        <li><time datetime="2025-04">Apr 2025</time><span>Joined Metadome.ai as an AI Research Engineer.</span></li>
+        <li><time datetime="2023-01">Jan 2023</time><span>Started as a Junior Research Fellow at IIT Delhi.</span></li>
+      </ul>
+    </section>
 
-      <section id="research" aria-labelledby="research-title">
-        <div class="section-heading"><h2 id="research-title">Research</h2><span>Selected work</span></div>
-        <article class="paper">
-          <p class="eyebrow">Manuscript · Submitted to ICLR 2025</p>
-          <h3>FCoReBench: Can LLMs Solve Challenging First-Order Combinatorial Reasoning Problems?</h3>
-          <p class="authors"><strong>Krishna Kartik</strong>, Chinmay Mittal, Mausam, Parag Singla</p>
-          <p>A benchmark of 40 computationally hard problems across graph theory and optimization. We proposed SymPro-LM, a neuro-symbolic framework that combines program interpreters with symbolic solvers to tackle structured reasoning tasks.</p>
-          <p class="paper-note">Research conducted at IIT Delhi with Prof. Parag Singla and Prof. Mausam.</p>
-        </article>
-        <article class="research-note">
-          <h3>Generalization in neural combinatorial optimization</h3>
-          <p>Investigated deep learning approaches to Sudoku and N-Queens, including a size-invariant neural integer linear programming architecture. The work explored few-shot generalization to larger Sudoku grids and comparisons with graph neural network baselines.</p>
-        </article>
-      </section>
+    <section id="research" aria-labelledby="research-title">
+      <h2 id="research-title">Selected research</h2>
+      <article>
+        <h3>FCoReBench: Can LLMs Solve Challenging First-Order Combinatorial Reasoning Problems?</h3>
+        <p class="entry-meta"><strong>Krishna Kartik</strong>, Chinmay Mittal, Mausam, Parag Singla</p>
+        <p class="entry-meta"><i>Manuscript submitted to ICLR 2025</i></p>
+        <p>A benchmark of 40 computationally hard problems across graph theory and optimization. We proposed SymPro-LM, a neuro-symbolic framework that combines program interpreters with symbolic solvers to tackle structured reasoning tasks.</p>
+      </article>
+      <article>
+        <h3>Generalization in neural combinatorial optimization</h3>
+        <p>Investigated deep learning approaches to Sudoku and N-Queens, including a size-invariant neural integer linear programming architecture. The work explored few-shot generalization to larger Sudoku grids and comparisons with graph neural network baselines.</p>
+      </article>
+    </section>
 
-      <section id="experience" aria-labelledby="experience-title">
-        <div class="section-heading"><h2 id="experience-title">Experience</h2></div>
-        <article class="dated-entry">
-          <div class="entry-date">Apr 2026 – Present</div>
-          <div><h3>Fractal Analytics</h3><p class="entry-role">Data Scientist · Bangalore</p><p>Developing LLM-as-a-Judge evaluation for product requirements and agentic workflows for security documentation. Built a unified security data model in Databricks and automated documentation workflows that reduced turnaround from a week to a few hours.</p></div>
-        </article>
-        <article class="dated-entry">
-          <div class="entry-date">Apr 2025 – Feb 2026</div>
-          <div><h3>Metadome.ai</h3><p class="entry-role">AI Research Engineer 1 · Bangalore</p><p>Built and deployed conversational AI for automotive applications, including a multilingual Graph-RAG agent using Neo4j and Qdrant. Developed evaluation and monitoring pipelines, dynamic prompt composition, and streaming improvements that reduced response latency from 12 to 3 seconds.</p></div>
-        </article>
-        <article class="dated-entry">
-          <div class="entry-date">Jan 2023 – Jun 2024</div>
-          <div><h3>Indian Institute of Technology Delhi</h3><p class="entry-role">Junior Research Fellow · New Delhi</p><p>Worked with Prof. Parag Singla and Prof. Mausam on neural combinatorial optimization, size generalization, and LLM reasoning. Developed FCoReBench and contributed to the SymPro-LM framework.</p></div>
-        </article>
-      </section>
+    <section id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <article>
+        <h3>Fractal Analytics</h3>
+        <p class="entry-meta">Data Scientist · Bangalore · <time datetime="2026-04">Apr 2026</time> – Present</p>
+        <p>Developing LLM-as-a-Judge evaluation for product requirements and agentic workflows for security documentation. Built a unified security data model in Databricks and automated documentation workflows that reduced turnaround from a week to a few hours.</p>
+      </article>
+      <article>
+        <h3>Metadome.ai</h3>
+        <p class="entry-meta">AI Research Engineer 1 · Bangalore · <time datetime="2025-04">Apr 2025</time> – <time datetime="2026-02">Feb 2026</time></p>
+        <p>Built and deployed conversational AI for automotive applications, including a multilingual Graph-RAG agent using Neo4j and Qdrant. Developed evaluation and monitoring pipelines, dynamic prompt composition, and streaming improvements that reduced response latency from 12 to 3 seconds.</p>
+      </article>
+      <article>
+        <h3>Indian Institute of Technology Delhi</h3>
+        <p class="entry-meta">Junior Research Fellow · New Delhi · <time datetime="2023-01">Jan 2023</time> – <time datetime="2024-06">Jun 2024</time></p>
+        <p>Worked with Prof. Parag Singla and Prof. Mausam on neural combinatorial optimization, size generalization, and LLM reasoning. Developed FCoReBench and contributed to the SymPro-LM framework.</p>
+      </article>
+    </section>
 
-      <section id="projects" aria-labelledby="projects-title">
-        <div class="section-heading"><h2 id="projects-title">Selected projects</h2><a href="https://github.com/kartikkrishna97">All repositories</a></div>
-        <div class="project-list">
-          <article><div class="project-heading"><h3><a href="https://github.com/kartikkrishna97/Mujoco-Agents">Learning agent behaviour</a></h3><span>Reinforcement learning</span></div><p>Imitation learning with DAgger and policy learning with Policy Gradient, Actor-Critic, and Soft Actor-Critic for Hopper and Ant in MuJoCo.</p></article>
-          <article><div class="project-heading"><h3>Video question answering</h3><span>Visual reasoning</span></div><p>Explored counterfactual, predictive, and explanatory reasoning on CLEVRER using a 3D CNN–BERT baseline and SlotFormer.</p></article>
-          <article><div class="project-heading"><h3><a href="https://github.com/kartikkrishna97/Transforming-Hand-Written-Equations-to-Latex">Handwritten equations to LaTeX</a></h3><span>Vision & language</span></div><p>Trained a CNN–LSTM model to decode equations from images and benchmarked BLIP for image-to-text generation.</p></article>
-          <article><div class="project-heading"><h3><a href="https://github.com/kartikkrishna97/Deep-Q-Learning">Deep Q-learning</a></h3><span>Reinforcement learning</span></div><p>Implemented tabular and deep Q-learning in a custom car environment, with experience replay and Double Q-learning.</p></article>
-        </div>
-      </section>
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Selected projects</h2>
+      <article>
+        <h3><a href="https://github.com/kartikkrishna97/Mujoco-Agents">Learning agent behaviour</a></h3>
+        <p>Imitation learning with DAgger and policy learning with Policy Gradient, Actor-Critic, and Soft Actor-Critic for Hopper and Ant in MuJoCo.</p>
+      </article>
+      <article>
+        <h3>Video question answering</h3>
+        <p>Explored counterfactual, predictive, and explanatory reasoning on CLEVRER using a 3D CNN–BERT baseline and SlotFormer.</p>
+      </article>
+      <article>
+        <h3><a href="https://github.com/kartikkrishna97/Transforming-Hand-Written-Equations-to-Latex">Handwritten equations to LaTeX</a></h3>
+        <p>Trained a CNN–LSTM model to decode equations from images and benchmarked BLIP for image-to-text generation.</p>
+      </article>
+      <article>
+        <h3><a href="https://github.com/kartikkrishna97/Deep-Q-Learning">Deep Q-learning</a></h3>
+        <p>Implemented tabular and deep Q-learning in a custom car environment, with experience replay and Double Q-learning.</p>
+      </article>
+    </section>
 
-      <section id="education" aria-labelledby="education-title">
-        <div class="section-heading"><h2 id="education-title">Education</h2></div>
-        <article class="dated-entry education-entry"><div class="entry-date">May 2022</div><div><h3>National Institute of Technology Karnataka</h3><p>M.Tech · Signal Processing and Machine Learning</p><p class="secondary">CGPA: 8.16 / 10</p></div></article>
-        <article class="dated-entry education-entry"><div class="entry-date">May 2019</div><div><h3>Jawaharlal Technological University, Hyderabad</h3><p>B.Tech · Electronics and Communication Engineering</p></div></article>
-      </section>
+    <section id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <article>
+        <h3>National Institute of Technology Karnataka</h3>
+        <p class="entry-meta">M.Tech · Signal Processing and Machine Learning · <time datetime="2022-05">May 2022</time></p>
+        <p>CGPA 8.16 / 10</p>
+      </article>
+      <article>
+        <h3>Jawaharlal Technological University, Hyderabad</h3>
+        <p class="entry-meta">B.Tech · Electronics and Communication Engineering · <time datetime="2019-05">May 2019</time></p>
+      </article>
+    </section>
 
-      <section id="service" aria-labelledby="service-title">
-        <div class="section-heading"><h2 id="service-title">Academic service</h2></div>
-        <h3>Conference reviewer</h3>
-        <ul class="service-list">
-          <li><strong>ICLR</strong> — 2025, 2026</li>
-          <li><strong>NeurIPS</strong> — 2026</li>
-          <li><strong>ICML</strong> — 2027 <span class="service-note">(upcoming)</span></li>
-        </ul>
-      </section>
-      <footer><span>Krishna Kartik</span><a href="mailto:kartikkrishna108@gmail.com">Get in touch</a><a href="#about">Back to top</a></footer>
-    </main>
-  </div>
+    <section id="service" aria-labelledby="service-title">
+      <h2 id="service-title">Academic service</h2>
+      <h3>Conference reviewer</h3>
+      <ul class="service-list">
+        <li><strong>ICLR</strong> · 2025, 2026</li>
+        <li><strong>NeurIPS</strong> · 2026</li>
+        <li><strong>ICML</strong> · 2027 (upcoming)</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <a href="mailto:kartikkrishna108@gmail.com">Get in touch</a>
+    <a href="#about">Back to top</a>
+  </footer>
 </body>
 </html>
